@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Counter App</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f4f6f8;
+    }
+
+    .counter {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 300px;
+    }
+
+    .counter h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .counter button {
+      padding: 10px 18px;
+      font-size: 20px;
+      margin: 0 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    #increment {
+      background-color: #4caf50;
+      color: white;
+    }
+
+    #decrement {
+      background-color: #f44336;
+      color: white;
+    }
+
+    .counter button:hover {
+      opacity: 0.85;
+    }
+
+    #message {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #ff5722;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="counter">
+    <h1 id="count">0</h1>
+    <button id="decrement">-</button>
+    <button id="increment">+</button>
+    <p id="message"></p>
+  </div>
+</body>
+<script src="counter.js"></script>
+</html>
